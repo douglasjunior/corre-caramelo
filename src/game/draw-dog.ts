@@ -16,7 +16,8 @@ export function drawDog(ctx: Ctx, mood: DogMood, time: number): void {
     let footX = hipX + 2;
     let footY = -3;
     if (running) {
-      footX = hipX + Math.cos(cycle + phase) * 13;
+      // The paw swings forward in the air and pushes back on the ground.
+      footX = hipX - Math.cos(cycle + phase) * 13;
       footY = -3 - Math.max(0, Math.sin(cycle + phase)) * 11;
     } else if (mood === 'jump') {
       footX = hipX + (hipX > 0 ? 14 : -14);
