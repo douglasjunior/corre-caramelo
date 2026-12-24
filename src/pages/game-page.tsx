@@ -40,7 +40,8 @@ export function GamePage() {
     >
       <canvas ref={canvasRef} className="absolute inset-0 size-full" role="img" aria-label="O cachorro caramelo correndo pela rua" />
 
-      <div className="pointer-events-none absolute inset-x-0 top-0 flex items-start justify-between p-3 pt-[max(0.75rem,env(safe-area-inset-top))]">
+      {/* Above the start, pause and game over layers, so the sound button always gets the tap. */}
+      <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-start justify-between p-3 pt-[max(0.75rem,env(safe-area-inset-top))]">
         <div className={cn('outlined text-white', phase === 'start' && 'invisible')}>
           <p className="text-3xl leading-none font-black tabular-nums" aria-label={`${score} pães de queijo`}>
             <span aria-hidden="true" className="flex items-center gap-2">

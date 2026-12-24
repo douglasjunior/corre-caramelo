@@ -2,6 +2,10 @@
 
 "Corre, Caramelo!": um jogo para o navegador do celular em que o vira-lata caramelo corre pela rua. Toque (ou barra de espaço) para pular, pegue pão de queijo e desvie dos obstáculos. Toda a arte é desenhada em canvas e todo o som é sintetizado no código (`src/game/`).
 
+**Jogue aqui: https://douglasjunior.github.io/corre-caramelo/**
+
+O jogo foi feito por agentes de IA no [ARC (Agent Remote Control)](https://github.com/douglasjunior/agent-remote-control).
+
 Built with Vite, React, TypeScript, React Router, Tailwind CSS, shadcn/ui and Vitest.
 
 ## Getting started
